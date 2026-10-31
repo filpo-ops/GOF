@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "defines": [
+        "NDEBUG",
+        "_FORTIFY_SOURCE=3",
+        "_GLIBCXX_ASSERTIONS"
+      ],
+      "includePath": [
+        "${workspaceFolder}/src",
+        "/usr/include/R/",
+        "/usr/local/include"
+      ],
+      "compilerPath": "/usr/bin/g++",
+      "cStandard": "${default}",
+      "cppStandard": "gnu++20",
+      "intelliSenseMode": "linux-gcc-x64"
+    }
+  ],
+  "version": 4
+}
