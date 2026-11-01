@@ -60,7 +60,7 @@ int count_living_neighbors(char *grid, int x , int y){
     for (int yo =-1; yo <=1; yo ++){
         for( int xo = -1; xo <=1; xo++){
             if ( xo == 0 && yo == 0) continue;
-            if (getcell(grid,x+xo,y+yo == ALIVE)) alive++;
+            if (getcell(grid,x+xo,y+yo) == ALIVE) alive++;
 
         }
     }return alive;
